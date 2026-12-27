@@ -41,6 +41,10 @@ MonarchSDK.shared.showRecorder()
 #endif
 ```
 
+To let testers say what’s wrong as they record, and read it beside the video, add `NSMicrophoneUsageDescription` to your
+app’s Info.plist. It’s optional, and requires iOS 26 or later. See
+[Let testers speak while they record](https://usemonarch.dev/docs/recording#let-testers-speak).
+
 The package is included in every build, Release too, and the compilation condition leaves out only your own code. Before you
 release your app, [exclude the framework](https://usemonarch.dev/docs#limit-monarch-to-internal-builds).
 

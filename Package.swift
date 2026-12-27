@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MonarchSDK",
-            url: "https://github.com/monarch-sdk/MonarchSDK/releases/download/0.2.0/MonarchSDK.xcframework.zip",
-            checksum: "2acb85d63cf4e4552f853f1b3bab0393887fc41355c5a79306f378810f66e83b"
+            url: "https://github.com/monarch-sdk/MonarchSDK/releases/download/0.2.1/MonarchSDK.xcframework.zip",
+            checksum: "371c83b3d02c68aed8078de05ad7da65f4c465bc31eb383339c542cdb619ce98"
         ),
     ]
 )
